@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="3" failed="5" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-05-05T14:03:20 IST" name="Default suite" finished-at="2025-05-05T14:04:54 IST" duration-ms="93765">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@327514f]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-05-05T14:03:20 IST" name="Default test" finished-at="2025-05-05T14:04:54 IST" duration-ms="93765">
+      <class name="runners.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@327514f]" started-at="2025-05-05T14:03:20 IST" name="setUpClass" finished-at="2025-05-05T14:03:21 IST" duration-ms="1021" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@7cfb8e98]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@327514f]" started-at="2025-05-05T14:03:21 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-05-05T14:03:34 IST" duration-ms="13347" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Open Amazon homepage"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Validate Amazon Product Functionality on Amazon website"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@327514f]" started-at="2025-05-05T14:03:34 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-05-05T14:03:41 IST" duration-ms="6243" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Navigate to Fashion section"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Validate Amazon Product Functionality on Amazon website"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@327514f]" started-at="2025-05-05T14:03:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-05-05T14:03:42 IST" duration-ms="1012" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Select Watches category"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Validate Amazon Product Functionality on Amazon website"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at utils.CommonMethods.clickButton(CommonMethods.java:121)
+at stepdefs.FashionSteps.i_click_on_the_watches_category(FashionSteps.java:21)
+at ✽.I click on the Watches category(file:///C:/Users/vaddipalli.nichith/eclipse-workspace/amazon-watch-verification/src/test/resources/features/TitanTesting.feature:14)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@327514f]" started-at="2025-05-05T14:03:42 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-05-05T14:03:43 IST" duration-ms="879" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Click on Titan brand"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Validate Amazon Product Functionality on Amazon website"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at utils.CommonMethods.clickButton(CommonMethods.java:121)
+at stepdefs.WatchSteps.i_select_the_titan_brand_logo(WatchSteps.java:21)
+at ✽.I select the Titan brand logo(file:///C:/Users/vaddipalli.nichith/eclipse-workspace/amazon-watch-verification/src/test/resources/features/TitanTesting.feature:19)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@327514f]" started-at="2025-05-05T14:03:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-05-05T14:04:14 IST" duration-ms="31175" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify product before clicking"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Validate Amazon Product Functionality on Amazon website"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at utils.CommonMethods.getElementText(CommonMethods.java:96)
+at stepdefs.TitanSteps.i_am_on_the_titan_watches_page(TitanSteps.java:17)
+at ✽.I am on the Titan watches page(file:///C:/Users/vaddipalli.nichith/eclipse-workspace/amazon-watch-verification/src/test/resources/features/TitanTesting.feature:23)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@327514f]" started-at="2025-05-05T14:04:14 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-05-05T14:04:14 IST" duration-ms="550" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Click and verify watch details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Validate Amazon Product Functionality on Amazon website"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at utils.CommonMethods.clickButton(CommonMethods.java:121)
+at stepdefs.ProductSteps.i_click_on_the_4th_row_4th_watch(ProductSteps.java:27)
+at ✽.I click on the 4th row, 4th watch(file:///C:/Users/vaddipalli.nichith/eclipse-workspace/amazon-watch-verification/src/test/resources/features/TitanTesting.feature:29)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@327514f]" started-at="2025-05-05T14:04:14 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-05-05T14:04:45 IST" duration-ms="30855" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate specifications and actions"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Validate Amazon Product Functionality on Amazon website"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at utils.CommonMethods.getElementText(CommonMethods.java:96)
+at stepdefs.ProductSteps.i_fetch_the_specifications_of_the_watch(ProductSteps.java:64)
+at ✽.I fetch the specifications of the watch(file:///C:/Users/vaddipalli.nichith/eclipse-workspace/amazon-watch-verification/src/test/resources/features/TitanTesting.feature:34)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@327514f]" started-at="2025-05-05T14:04:45 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-05-05T14:04:54 IST" duration-ms="8474" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search and verify product details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Validate Amazon Product Functionality on Amazon website"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@327514f]" started-at="2025-05-05T14:04:54 IST" name="tearDownClass" finished-at="2025-05-05T14:04:54 IST" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runners.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
